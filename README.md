@@ -6,7 +6,7 @@ Transportation is a major concern for students and faculty in large educational 
 The NSRIT Smart Bus Tracker application is designed to solve this problem by providing live bus tracking, role-based dashboards, and real-time route information using modern Android development tools.
 
 This application helps students, faculty, and drivers stay connected through a single platform.
-<img width="4460" height="555" alt="image" src="https://github.com/user-attachments/assets/70314d8c-bde2-4e57-9210-1d66ab7d23c2" />
+
 
 <img width="1715" height="988" alt="image" src="https://github.com/user-attachments/assets/d44a1a41-30fd-4d14-8aae-f97d168e88cc" />
 <img width="1265" height="768" alt="image" src="https://github.com/user-attachments/assets/493674ab-5bf9-42db-8b5e-63b80badc060" />
@@ -23,7 +23,7 @@ Students can pay fee using our App
 Bottom navigation UI for easy access to features
 Simple and secure registration & login process
 Scalable architecture for future enhancements
-<img width="1579" height="615" alt="image" src="https://github.com/user-attachments/assets/7479f342-ddf2-4a7f-b8c0-c2e6f70e3427" />
+
 Advantages
 Saves time for students and faculty
 Students can pay fee using our App
